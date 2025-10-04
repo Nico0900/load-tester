@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Load Testing Tool - 130 Métodos de Testing Profesional</title>
+    <meta name="description" content="Herramienta profesional de load testing con 130 métodos avanzados, Chaos Engineering y métricas de nivel enterprise.">
+
+    <style>
+        :root {
+            --primary: #6366f1;
+            --primary-dark: #4f46e5;
+            --secondary: #10b981;
+            --dark: #1f2937;
+            --light: #f3f4f6;
+            --text: #374151;
+            --accent: #f59e0b;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            font-weight: 800;
+        }
+
+        .hero .subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 40px;
+            opacity: 0.95;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: var(--secondary);
+            color: white;
+            padding: 18px 50px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 1.2rem;
+            font-weight: 600;
+            transition: transform 0.2s, box-shadow 0.2s;
+            box-shadow: 0 10px 30px rgba(16, 185, 129, 0.3);
+            margin: 10px;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(16, 185, 129, 0.4);
+        }
+
+        .cta-secondary {
+            background: white;
+            color: var(--primary);
+        }
+
+        /* Features Section */
+        .features {
+            padding: 80px 0;
+            background: white;
+        }
+
+        .features h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 60px;
+            color: var(--dark);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .feature-card {
+            padding: 30px;
+            background: var(--light);
+            border-radius: 12px;
+            transition: transform 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-card h3 {
+            color: var(--primary);
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        /* Pricing Section */
+        .pricing {
+            padding: 80px 0;
+            background: var(--light);
+        }
+
+        .pricing h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .pricing-subtitle {
+            text-align: center;
+            font-size: 1.2rem;
+            color: var(--text);
+            margin-bottom: 60px;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .pricing-card {
+            background: white;
+            border-radius: 16px;
+            padding: 40px 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+            position: relative;
+            border: 3px solid transparent;
+        }
+
+        .pricing-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+        }
+
+        .pricing-card.popular {
+            border-color: var(--secondary);
+            transform: scale(1.05);
+        }
+
+        .pricing-card.popular::before {
+            content: "MAS POPULAR";
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--secondary);
+            color: white;
+            padding: 5px 20px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 700;
+        }
+
+        .pricing-card h3 {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            color: var(--dark);
+        }
+
+        .pricing-card .price {
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin: 20px 0;
+        }
+
+        .pricing-card .price small {
+            font-size: 1rem;
+            color: var(--text);
+            font-weight: 400;
+        }
+
+        .pricing-card .price-label {
+            font-size: 0.9rem;
+            color: #6b7280;
+            margin-bottom: 20px;
+        }
+
+        .pricing-card ul {
+            list-style: none;
+            margin: 30px 0;
+            text-align: left;
+        }
+
+        .pricing-card ul li {
+            padding: 10px 0;
+            border-bottom: 1px solid var(--light);
+        }
+
+        .pricing-card ul li::before {
+            content: "✓ ";
+            color: var(--secondary);
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        .pricing-card .btn {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            background: var(--primary);
+            color: white;
+            text-decoration: none;
+            text-align: center;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: background 0.3s;
+            margin-top: 20px;
+        }
+
+        .pricing-card .btn:hover {
+            background: var(--primary-dark);
+        }
+
+        .pricing-card.free .btn {
+            background: var(--secondary);
+        }
+
+        /* Comparison Section */
+        .comparison {
+            padding: 80px 0;
+            background: white;
+        }
+
+        .comparison h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 60px;
+        }
+
+        .comparison-table {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .comparison-table table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .comparison-table th,
+        .comparison-table td {
+            padding: 20px;
+            text-align: left;
+            border-bottom: 1px solid var(--light);
+        }
+
+        .comparison-table th {
+            background: var(--primary);
+            color: white;
+            font-weight: 600;
+        }
+
+        .comparison-table .check {
+            color: var(--secondary);
+            font-size: 1.5rem;
+        }
+
+        .comparison-table .cross {
+            color: #ef4444;
+            font-size: 1.5rem;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            padding: 80px 0;
+            background: var(--light);
+        }
+
+        .testimonials h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 60px;
+        }
+
+        .testimonial-card {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            border-left: 5px solid var(--primary);
+        }
+
+        .testimonial-card p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        /* CTA Section */
+        .cta-section {
+            padding: 100px 0;
+            background: var(--dark);
+            color: white;
+            text-align: center;
+        }
+
+        .cta-section h2 {
+            font-size: 3rem;
+            margin-bottom: 30px;
+        }
+
+        /* Footer */
+        footer {
+            padding: 40px 0;
+            background: #111827;
+            color: white;
+            text-align: center;
+        }
+
+        .badge {
+            display: inline-block;
+            background: var(--secondary);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero .subtitle {
+                font-size: 1.2rem;
+            }
+
+            .pricing-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .pricing-card.popular {
+                transform: scale(1);
+            }
+
+            .comparison-table {
+                overflow-x: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="badge">130 METODOS NIVEL DIOS</div>
+            <h1>Advanced Load Testing Tool</h1>
+            <p class="subtitle">La herramienta profesional de testing de carga mas completa del mercado</p>
+
+            <p style="margin-top: 20px; opacity: 0.9; font-size: 1.2rem;">
+                Version FREE disponible | Planes desde $79 | 30 dias de garantia
+            </p>
+
+            <div style="margin-top: 30px;">
+                <a href="#pricing" class="cta-button">Ver Planes y Precios</a>
+                <a href="https://gumroad.com/l/load-tester-free" class="cta-button cta-secondary">Descargar FREE</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2>Caracteristicas Profesionales</h2>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>130 Metodos de Testing</h3>
+                    <p>Desde tests basicos HTTP hasta Chaos Engineering avanzado. Cubre TODOS los escenarios posibles.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">💥</div>
+                    <h3>Chaos Engineering</h3>
+                    <p>Simula fallos de red, perdida de paquetes, DNS failures, y degradacion de conexion.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Metricas Avanzadas</h3>
+                    <p>P50/P95/P99, TTFB, Throughput, Apdex Score, Cache Hit Ratio, y monitoreo de recursos.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🌐</div>
+                    <h3>Trafico Realista</h3>
+                    <p>Patrones diurnos, estacionales, bot vs humano, mobile vs desktop.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Alto Rendimiento</h3>
+                    <p>Hasta 200+ hilos concurrentes. Payloads de hasta 10MB. Sin limites de requests.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>100% Legal</h3>
+                    <p>Disclaimers completos, terminos de uso claros, proteccion legal total.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2>Planes y Precios</h2>
+            <p class="pricing-subtitle">Elige el plan perfecto para ti o tu equipo</p>
+
+            <div class="pricing-grid">
+                <!-- FREE -->
+                <div class="pricing-card free">
+                    <h3>FREE</h3>
+                    <div class="price">
+                        $0
+                    </div>
+                    <div class="price-label">Gratis para siempre</div>
+
+                    <ul>
+                        <li>50 metodos de testing</li>
+                        <li>Max 50 requests/metodo</li>
+                        <li>Metricas basicas</li>
+                        <li>Codigo fuente incluido</li>
+                        <li>Documentacion completa</li>
+                    </ul>
+
+                    <a href="https://gumroad.com/l/load-tester-free" class="btn">Descargar Gratis</a>
+                </div>
+
+                <!-- INDIVIDUAL PRO -->
+                <div class="pricing-card popular">
+                    <h3>Individual PRO</h3>
+                    <div class="price">
+                        $79
+                        <small>/ una vez</small>
+                    </div>
+                    <div class="price-label">Licencia lifetime - 1 usuario</div>
+
+                    <ul>
+                        <li>130 metodos completos</li>
+                        <li>Requests ilimitados</li>
+                        <li>Chaos Engineering</li>
+                        <li>Metricas avanzadas P95/P99</li>
+                        <li>TTFB & Throughput</li>
+                        <li>Ejecutable Windows (.exe)</li>
+                        <li>Soporte prioritario</li>
+                        <li>Actualizaciones lifetime</li>
+                    </ul>
+
+                    <a href="https://gumroad.com/l/load-tester-pro" class="btn">Comprar Individual</a>
+                </div>
+
+                <!-- TEAM -->
+                <div class="pricing-card">
+                    <h3>Team</h3>
+                    <div class="price">
+                        $299
+                        <small>/ una vez</small>
+                    </div>
+                    <div class="price-label">5 licencias - Ahorra $96 (24%)</div>
+
+                    <ul>
+                        <li>Todo de Individual PRO</li>
+                        <li>5 licencias unicas</li>
+                        <li>Gestion de equipo</li>
+                        <li>Soporte prioritario para equipo</li>
+                        <li>Facturacion corporativa</li>
+                        <li>Actualizaciones lifetime</li>
+                    </ul>
+
+                    <a href="https://gumroad.com/l/load-tester-team" class="btn">Comprar Team</a>
+                </div>
+
+                <!-- ENTERPRISE -->
+                <div class="pricing-card">
+                    <h3>Enterprise</h3>
+                    <div class="price">
+                        $999
+                        <small>/ una vez</small>
+                    </div>
+                    <div class="price-label">20 licencias - Ahorra $581 (37%)</div>
+
+                    <ul>
+                        <li>Todo de Team</li>
+                        <li>20 licencias unicas</li>
+                        <li>Gestion enterprise</li>
+                        <li>SLA garantizado</li>
+                        <li>Soporte 24/7 dedicado</li>
+                        <li>Onboarding personalizado</li>
+                        <li>Training para equipo</li>
+                        <li>Facturacion con datos fiscales</li>
+                    </ul>
+
+                    <a href="https://gumroad.com/l/load-tester-enterprise" class="btn">Comprar Enterprise</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Section -->
+    <section class="comparison">
+        <div class="container">
+            <h2>Comparacion Detallada</h2>
+
+            <div class="comparison-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Caracteristica</th>
+                            <th>FREE</th>
+                            <th>Individual PRO</th>
+                            <th>Team</th>
+                            <th>Enterprise</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Metodos de Testing</td>
+                            <td>50 basicos</td>
+                            <td><strong>130 completos</strong></td>
+                            <td><strong>130 completos</strong></td>
+                            <td><strong>130 completos</strong></td>
+                        </tr>
+                        <tr>
+                            <td>Requests por metodo</td>
+                            <td>Max 50</td>
+                            <td><strong>ILIMITADOS</strong></td>
+                            <td><strong>ILIMITADOS</strong></td>
+                            <td><strong>ILIMITADOS</strong></td>
+                        </tr>
+                        <tr>
+                            <td>Licencias incluidas</td>
+                            <td>-</td>
+                            <td>1</td>
+                            <td>5</td>
+                            <td>20</td>
+                        </tr>
+                        <tr>
+                            <td>Chaos Engineering</td>
+                            <td class="cross">✗</td>
+                            <td class="check">✓</td>
+                            <td class="check">✓</td>
+                            <td class="check">✓</td>
+                        </tr>
+                        <tr>
+                            <td>Metricas Avanzadas (P95/P99)</td>
+                            <td class="cross">✗</td>
+                            <td class="check">✓</td>
+                            <td class="check">✓</td>
+                            <td class="check">✓</td>
+                        </tr>
+                        <tr>
+                            <td>Ejecutable Windows (.exe)</td>
+                            <td class="cross">✗</td>
+                            <td class="check">✓</td>
+                            <td class="check">✓</td>
+                            <td class="check">✓</td>
+                        </tr>
+                        <tr>
+                            <td>Soporte</td>
+                            <td class="cross">✗</td>
+                            <td class="check">✓ Prioritario</td>
+                            <td class="check">✓ Prioritario</td>
+                            <td class="check">✓ 24/7 Dedicado</td>
+                        </tr>
+                        <tr>
+                            <td>SLA Garantizado</td>
+                            <td class="cross">✗</td>
+                            <td class="cross">✗</td>
+                            <td class="cross">✗</td>
+                            <td class="check">✓</td>
+                        </tr>
+                        <tr>
+                            <td>Onboarding Personalizado</td>
+                            <td class="cross">✗</td>
+                            <td class="cross">✗</td>
+                            <td class="cross">✗</td>
+                            <td class="check">✓</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Precio</strong></td>
+                            <td><strong>GRATIS</strong></td>
+                            <td><strong>$79</strong></td>
+                            <td><strong>$299</strong></td>
+                            <td><strong>$999</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <h2>Lo que dicen nuestros usuarios</h2>
+
+            <div class="testimonial-card">
+                <p>"Esta herramienta nos ayudo a identificar un cuello de botella critico antes del Black Friday. Nos salvo de una caida masiva!"</p>
+                <p class="testimonial-author">— Carlos M., DevOps Engineer</p>
+            </div>
+
+            <div class="testimonial-card">
+                <p>"Los 130 metodos cubren literalmente TODO. Desde tests basicos hasta chaos engineering profesional. Vale cada centavo."</p>
+                <p class="testimonial-author">— Ana R., QA Lead</p>
+            </div>
+
+            <div class="testimonial-card">
+                <p>"Las metricas P95/P99 y el Apdex Score nos permitieron optimizar nuestro SLA y mejorar la experiencia de usuario un 40%."</p>
+                <p class="testimonial-author">— Miguel S., CTO</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Listo para llevar tu testing al siguiente nivel?</h2>
+            <p style="font-size: 1.3rem; margin-bottom: 40px;">
+                Unete a cientos de desarrolladores que confian en nuestra herramienta
+            </p>
+
+            <div>
+                <a href="#pricing" class="cta-button">Ver Planes y Precios</a>
+                <a href="https://gumroad.com/l/load-tester-free" class="cta-button cta-secondary">Probar Gratis</a>
+            </div>
+
+            <p style="margin-top: 30px; opacity: 0.9;">
+                Licencia lifetime | 30 dias de garantia | Actualizaciones gratis
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Advanced Load Testing Tool. Todos los derechos reservados.</p>
+            <p style="margin-top: 10px; opacity: 0.7;">
+                <a href="#" style="color: white; text-decoration: none;">Terminos</a> |
+                <a href="#" style="color: white; text-decoration: none;">Privacidad</a> |
+                <a href="mailto:nv0900nico@gmail.com" style="color: white; text-decoration: none;">Contacto</a>
+            </p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,161 @@
+MIT License
+
+Copyright (c) 2025 Advanced Load Testing Tool Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+LEGAL DISCLAIMER AND COMPLETE WAIVER OF LIABILITY
+
+⚠️  IMPORTANT: READ THIS CAREFULLY BEFORE USING THE SOFTWARE
+
+This disclaimer is legally binding and supersedes any other terms or conditions.
+
+1. COMPLETE DISCLAIMER OF LIABILITY
+
+   THE AUTHOR(S) AND CONTRIBUTOR(S) OF THIS SOFTWARE:
+
+   a) EXPRESSLY DISCLAIM ALL LIABILITY for any use, misuse, or abuse of this software
+   b) ARE NOT and CANNOT BE HELD RESPONSIBLE for:
+      - Any illegal activities conducted by users
+      - Any damages (direct, indirect, incidental, special, or consequential)
+      - Any loss of data, profits, or business opportunities
+      - Any legal consequences faced by users
+      - Any violations of laws, regulations, or terms of service
+      - Any harm caused to third parties
+
+   c) DO NOT AUTHORIZE, ENCOURAGE, OR CONDONE any illegal or unauthorized use
+   d) PROVIDE NO WARRANTY, support, or assistance for illegal activities
+   e) RESERVE THE RIGHT to cooperate with law enforcement in cases of misuse
+
+2. AUTHORIZED USE ONLY
+
+   This software is intended EXCLUSIVELY for:
+
+   a) Testing websites, systems, and infrastructure YOU OWN
+   b) Testing systems where you have EXPLICIT WRITTEN AUTHORIZATION from the legal owner
+   c) Educational purposes in controlled, authorized environments
+   d) Research in compliance with applicable laws and ethics
+
+   ANY OTHER USE IS STRICTLY PROHIBITED AND LIKELY ILLEGAL.
+
+3. PROHIBITED USES
+
+   You are ABSOLUTELY PROHIBITED from using this software to:
+
+   a) Conduct ANY testing without proper written authorization
+   b) Perform denial-of-service (DoS/DDoS) attacks
+   c) Test third-party systems without explicit permission
+   d) Bypass security measures, rate limits, or access controls
+   e) Cause damage, disruption, or degradation of services
+   f) Violate ANY local, state, national, or international law
+   g) Infringe on privacy rights or data protection regulations
+
+4. LEGAL CONSEQUENCES OF UNAUTHORIZED USE
+
+   Unauthorized use may constitute CRIMINAL OFFENSE under:
+
+   - Computer Fraud and Abuse Act (CFAA) - USA
+     Penalties: Up to 10 years imprisonment, $250,000 fines
+
+   - Computer Misuse Act 1990 - UK
+     Penalties: Up to 10 years imprisonment, unlimited fines
+
+   - GDPR - European Union
+     Penalties: Up to €20 million or 4% annual turnover
+
+   - Similar cybercrime laws in virtually ALL jurisdictions worldwide
+
+   You may face:
+   - Criminal prosecution and imprisonment
+   - Civil lawsuits and financial damages
+   - Permanent criminal record
+   - Loss of professional certifications
+   - Reputational damage
+
+5. USER RESPONSIBILITY AND ACCEPTANCE
+
+   BY USING THIS SOFTWARE, YOU EXPLICITLY ACKNOWLEDGE AND AGREE THAT:
+
+   a) You are the SOLE PERSON RESPONSIBLE for your actions
+   b) You have read and understood all applicable laws
+   c) You possess legal authorization to test your target(s)
+   d) You accept ALL legal, civil, and criminal liability
+   e) You will NOT hold the author(s) responsible for ANY consequences
+   f) You understand that unauthorized use is a CRIME
+   g) You are acting independently and voluntarily
+
+6. INDEMNIFICATION
+
+   You AGREE TO INDEMNIFY, DEFEND, AND HOLD HARMLESS the author(s),
+   contributor(s), and any affiliated parties from:
+
+   - ALL claims, demands, damages, losses, and expenses
+   - Legal fees and court costs
+   - Any liability arising from your use of this software
+   - Any consequences of your actions while using this software
+
+7. NO CONTROL OVER USE
+
+   The author(s) have NO CONTROL over how users employ this software and
+   CANNOT PREVENT misuse. Users act entirely of their own volition.
+
+8. SEVERABILITY
+
+   If any provision of this disclaimer is found invalid or unenforceable,
+   the remaining provisions shall remain in full force and effect.
+
+9. JURISDICTION
+
+   This disclaimer shall be governed by the laws of the jurisdiction where
+   the author resides, without regard to conflict of law principles.
+
+10. FINAL ACKNOWLEDGMENT
+
+    By downloading, copying, installing, or using this software in any way,
+    you acknowledge that:
+
+    - You have read this entire disclaimer
+    - You understand and accept ALL terms
+    - You agree to be legally bound by these terms
+    - You waive any right to hold the author(s) liable
+    - You assume complete responsibility for your actions
+
+═══════════════════════════════════════════════════════════════════════════
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+THIS DISCLAIMER CONSTITUTES THE ENTIRE AGREEMENT REGARDING LIABILITY AND
+SUPERSEDES ALL PRIOR OR CONTEMPORANEOUS AGREEMENTS, REPRESENTATIONS, OR
+UNDERSTANDINGS.
+
+═══════════════════════════════════════════════════════════════════════════
+
+⚖️  USE RESPONSIBLY. USE LEGALLY. USE AT YOUR OWN RISK.
+
+---
+
+For questions or concerns about licensing, please contact the project maintainers.

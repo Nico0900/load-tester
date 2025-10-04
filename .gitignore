@@ -1,0 +1,148 @@
+# ========================================
+# GITIGNORE - Advanced Load Testing Tool
+# ========================================
+
+# ❌ ARCHIVOS SENSIBLES (NUNCA SUBIR)
+# ========================================
+license.key
+licenses.json
+*.key
+*.pem
+*.env
+.env
+secrets/
+
+# ❌ ARCHIVOS DE PRODUCTO (PRIVADOS)
+# ========================================
+*.py
+advanced_load_tester.py
+advanced_load_tester_free.py
+advanced_load_tester_pro.py
+load_tester.py
+license_generator.py
+license_validator.py
+build_all.py
+convert_logo.py
+PLANES/
+requirements.txt
+
+# ❌ DISTRIBUCIONES COMPILADAS
+# ========================================
+DISTRIBUCIONES/
+dist/
+build/
+*.exe
+*.msi
+*.dmg
+*.pkg
+*.deb
+*.rpm
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# ❌ ARCHIVOS TEMPORALES PYTHON
+# ========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+.eggs/
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+*.cover
+*.log
+
+# ❌ ENTORNOS VIRTUALES
+# ========================================
+venv/
+env/
+ENV/
+.venv
+virtualenv/
+
+# ❌ IDEs Y EDITORES
+# ========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-project
+*.sublime-workspace
+
+# ❌ ARCHIVOS PYINSTALLER
+# ========================================
+*.spec.bak
+build/
+dist/
+*.manifest
+*.spec~
+
+# ❌ LOGS Y BASES DE DATOS
+# ========================================
+*.log
+*.sqlite
+*.db
+*.sql
+
+# ❌ ARCHIVOS GRANDES
+# ========================================
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.psd
+*.ai
+!logo.ico
+!logo.jpg
+
+# ❌ BACKUPS
+# ========================================
+*.bak
+*.backup
+*.old
+*.orig
+*~
+
+# ❌ SISTEMAS OPERATIVOS
+# ========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ❌ CARPETAS DE PLANES (build y dist)
+# ========================================
+PLANES/*/build/
+PLANES/*/dist/
+PLANES/*/*.exe
+
+# ❌ DOCUMENTACIÓN INTERNA
+# ========================================
+*.md
+!README.md
+
+# ✅ EXCEPCIONES (SI SUBIR)
+# ========================================
+!.gitignore
+!README.md
+!LICENSE
+!landing-page.html
+!logo.jpg
+!logo.ico
